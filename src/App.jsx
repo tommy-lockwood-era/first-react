@@ -13,6 +13,7 @@ function App() {
     <>
       <section id="center">
         <Welcome name="Bob" />
+        <hr />
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />

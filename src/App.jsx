@@ -12,7 +12,7 @@ function App() {
   return (
     <>
       <section id="center">
-        <Welcome name="Bob" />
+        <Welcome name="Michael" />
         <hr />
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
